@@ -46,7 +46,7 @@ class FourWheeler extends VehicleParking implements ParkingCharge {
     }
 }
 
-public class Main {
+public class Parking{
     public static void main(String[] args) {
         ParkingCharge p;
         p = new TwoWheeler("KA-01-1234", 4);
